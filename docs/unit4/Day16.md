@@ -142,7 +142,7 @@ On Windows, download the `.zip` and check it with `certutil -hashfile apache-jme
 |---|---|---|
 | **BlazeDemo** (`blazedemo.com`, BlazeMeter's public practice site) | **≤ 10 users, ≤ 5 minutes**, think time on, no embedded resources | It is someone else's service; practice traffic must stay light. The plan identifies itself with the User-Agent `ATEST03-course-lab JMeter/5.6.3 (training load test)`, and its setUp guard **refuses** heavier runs |
 | **The local order-events sandbox** (Unit 3) | Anything: stress, spike, soak | You own it and run it on your machine |
-| The Unit 1 Shopify demo shop | **No load tests** | Not agreed; it has bot protection; Units 1–2 already run there serially |
+| The web shop of the functional suites (Swag Labs; first the Shopify demo shop) | **No load tests** | Not agreed; it is a shared demo for functional automation; the browser suites already exercise it |
 
 ---
 

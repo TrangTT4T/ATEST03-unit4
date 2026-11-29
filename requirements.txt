@@ -9,6 +9,7 @@ pytest-timeout==2.4.0  # a hung test fails with a stack trace instead of stallin
 Appium-Python-Client==6.1.7
 aiohttp==3.14.5
 websockets==17.4
+python-dotenv==1.0.1  # reads the demo accounts from .env (never committed)
 boto3==1.44.5
 moto[s3]==5.2.5        # S3 double for the artifact-store tests
 PyYAML==6.0.3          # the cloud audit reads YAML

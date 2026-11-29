@@ -8,6 +8,9 @@ venv
 .mypy_cache
 .ruff_cache
 reports
+# Local credentials (the Swag Labs demo accounts) never enter an image.
+.env
+.env.*
 archive
 build
 docker
