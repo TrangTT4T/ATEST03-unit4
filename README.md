@@ -461,8 +461,8 @@ The traceability matrix is printed after every run and written to
   Skipped unless the AWS repository variables exist.
 - **live** (main, nightly, or manual): Swag Labs, smoke on push; nightly the full BDD regression
   plus the page-object tests; 4 workers; the demo accounts come from the repository secrets
-  `SWAG_USERNAME`, `SWAG_LOCKED_OUT_USERNAME`, `SWAG_PASSWORD` (without them the live tests are
-  skipped and name the secrets to set); reports uploaded as artifacts.
+  `SWAG_USERNAME`, `SWAG_LOCKED_OUT_USERNAME`, `SWAG_PASSWORD` (without them the job fails at once
+  and names the missing secrets, instead of passing with every test skipped); reports uploaded as artifacts.
 
 **Run workflow (manual):** Actions → ci → Run workflow. The quality job always runs; switch the other jobs on or
 off with `container`, `performance` (+ `blazedemo`) and `live`, and pick `live_suite` (smoke or regression).
